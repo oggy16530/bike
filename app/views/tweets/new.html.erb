@@ -1,0 +1,40 @@
+<div class="tweet-form-page">
+
+  
+  <h3>新規投稿ページ</h3>
+  <%= form_for @tweet do |f| %>
+
+
+    <div class="field">
+      <%= f.label :題名 %>
+      <%= f.text_field :title, :size => 30 %>
+    </div>
+
+
+  <div class="field">
+      <%= f.label :本文  %>
+      <%= f.text_area :body, :size => "30x2" %>
+    </div>
+
+
+    <div class="field">
+      <%= f.label :商品名 %>
+      <%= f.text_field :product_name, :size => 30 %>
+    </div>
+
+
+    <div class="field">
+      <%= f.label :商品のURL  %>
+      <%= f.text_area :product_url, :size => "30x2" %>
+    </div>
+
+    <div class="field">
+      <%= f.label :画像 %>
+      <%= f.file_field :image %>
+    </div>
+
+    <%= f.submit "投稿する" %>
+  <% end %>
+
+  <%= link_to "一覧に戻る", tweets_path %>
+</div>

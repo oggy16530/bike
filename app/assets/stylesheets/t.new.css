@@ -1,0 +1,76 @@
+/* タイトル */
+h3 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 32px;
+}
+
+
+
+/* フォーム全体 */
+form {
+  width: 420px;
+  margin: 0 auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* 各入力欄 */
+.field {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ラベル */
+.field label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* テキスト入力 */
+.field input[type="text"],
+.field textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* 画像アップロード */
+.field input[type="file"] {
+  margin-top: 5px;
+}
+
+/* 投稿ボタン */
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background: #45a049;
+}
+
+/* 戻るリンク */
+.tweet-form-page a {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #333;
+}
+
+.tweet-form-page a:hover {
+  text-decoration: underline;
+}

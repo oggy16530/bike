@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <header class="main-header">
+      <h2>🛵 原付のすすめ</h2>
+
+      <div class="header-menu">
+        <%= link_to "投稿一覧", tweets_path %>
+        <%= link_to "クイズ", quizzes_path %>
+        <%= link_to "原付診断", scooters_path %>
+
+        <% if user_signed_in? %>
+          <%= link_to "新規投稿", new_tweet_path %>
+          <%= link_to "ログアウト", destroy_user_session_path, method: :delete %>
+        <% else %>
+          <%= link_to "ログイン", new_user_session_path %>
+        <% end %>
+      </div>
+    </header>
+
+    <div class="main-content">
+      <p class="notice"><%= notice %></p>
+      <p class="alert"><%= alert %></p>
+
+      <%= yield %>
+    </div>
+  </body>
+
+  <head>
+    <title><%= content_for(:title) || "Bike" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <script src="https://kit.fontawesome.com/e30b936e70.js" crossorigin="anonymous"></script>
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  
+</html>

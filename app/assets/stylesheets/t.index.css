@@ -1,0 +1,92 @@
+.login-guide {
+  background-color: #f5f5f5;
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 0 5px;
+  display: inline-block;
+}
+.signup-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 0 5px;
+  display: inline-block;
+}
+
+.new-post-button {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.new-post-button a {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.new-post-button a:hover {
+  background: #45a049;
+}
+
+.tweet-like {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tweet-like form {
+  display: inline;
+}
+
+.tweet-like button {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.tweet-like {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-top: 10px;
+
+  display: flex;
+  justify-content: flex-end;
+}
+
+.like-button:hover {
+  transform: scale(1.1);
+}
+
+.tweet-card {
+  position: relative;
+}
+
+.tweet-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}

@@ -1,0 +1,25 @@
+<div class="auth-container">
+  <h2>パスワードをお忘れですか？</h2>
+
+  <p class="password-text">
+    登録しているメールアドレスを入力してください。<br>
+    パスワード再設定用のリンクを送信します。
+  </p>
+
+  <%= form_for(resource, as: resource_name, url: password_path(resource_name)) do |f| %>
+
+    <div class="field">
+      <%= f.label :email, "メールアドレス" %><br>
+      <%= f.email_field :email, autofocus: true %>
+    </div>
+
+    <div class="actions">
+      <%= f.submit "パスワード再設定メールを送信", class: "auth-submit" %>
+    </div>
+
+  <% end %>
+
+  <p class="auth-link">
+    <%= link_to "ログイン画面に戻る", new_user_session_path %>
+  </p>
+</div>

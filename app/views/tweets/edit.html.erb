@@ -1,0 +1,43 @@
+<h1 class="page-title">投稿を編集する</h1>
+
+<div class="form-container">
+  <%= form_for @tweet, html: { multipart: true } do |f| %>
+
+    <div class="form-group">
+      <%= f.label :題名 %>
+      <%= f.text_field :title %>
+    </div>
+
+    <div class="form-group">
+      <%= f.label :本文 %>
+      <%= f.text_area :body %>
+    </div>
+
+    <div class="form-group">
+      <%= f.label :商品名 %>
+      <%= f.text_field :product_name %>
+    </div>
+
+    <div class="form-group">
+      <%= f.label :商品のURL %>
+      <%= f.text_field :product_url %>
+    </div>
+
+    <div class="form-group">
+      <%= f.label :画像 %>
+      <%= f.file_field :image %>
+    </div>
+
+    <% if @tweet.image.attached? %>
+      <div class="current-image">
+        <p>現在の画像：</p>
+        <%= image_tag @tweet.image %>
+      </div>
+    <% end %>
+
+    <%= f.submit "更新する", class: "submit-btn" %>
+
+  <% end %>
+
+  <%= link_to "一覧に戻る", tweets_path, class: "back-link" %>
+</div>
